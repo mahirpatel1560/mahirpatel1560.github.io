@@ -509,8 +509,8 @@
     history.push(raw); hIdx = history.length;
     if (cmd === 'sudo hire-me' || cmd === 'sudo hire me' || cmd === 'hire-me' || cmd === 'hire me') {
       tprint('<span class="c-g">[sudo] permission granted.</span>');
-      tprint('summer 2027: software · ML · embedded · silicon.');
-      tprint('email me: <a href="mailto:mpate452@illinois.edu?subject=Summer%202027">mpate452@illinois.edu</a>');
+      tprint('taking PCB design and review work.');
+      tprint('email me: <a href="mailto:mpate452@illinois.edu?subject=PCB%20work">mpate452@illinois.edu</a>');
       return;
     }
     if (CMDS[cmd]) CMDS[cmd]();
